@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # ☕ Java & DSA Journey
 
 > Learning Java | Practicing DSA | Growing as a Software Developer 🚀
@@ -31,10 +31,7 @@ This repository documents my learning and practice in Java programming and Data 
 
 Learn → Practice → Build → Improve
 
----
 
-
-=======
 # My-Coding-journey
 My Java programming practice and learning journey, DSA practice
->>>>>>> e1988a83aa4477f6ab416c36767812822ba7ac1c
+
